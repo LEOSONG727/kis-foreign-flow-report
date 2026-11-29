@@ -3,39 +3,39 @@
   "prompt_hash": "eedd5ea91139456e",
   "model": "jev-1.13.0",
   "rows": 5820,
-  "rows_with_text": 5591,
-  "jev_answered": 428,
+  "rows_with_text": 5594,
+  "jev_answered": 475,
   "flags": [
     {
       "source": "jev",
-      "flag_rate": 0.004672897196261682,
-      "flagged": 2,
-      "excess_flagged": 0.14081241354961488,
-      "excess_clean": 0.03161213311975863,
+      "flag_rate": 0.014736842105263158,
+      "flagged": 7,
+      "excess_flagged": 0.09947502089003106,
+      "excess_clean": 0.03768266748499558,
       "severe_flagged": 0.0,
-      "severe_clean": 0.2347417840375587
+      "severe_clean": 0.23504273504273504
     },
     {
       "source": "kw",
-      "flag_rate": 0.04450171821305842,
-      "flagged": 259,
-      "excess_flagged": -0.04031275020257387,
-      "excess_clean": -0.00048827390595654666,
-      "severe_flagged": 0.20077220077220076,
-      "severe_clean": 0.11221003416651681
+      "flag_rate": 0.04570446735395189,
+      "flagged": 266,
+      "excess_flagged": -0.03590872224112941,
+      "excess_clean": 0.0003978817545825123,
+      "severe_flagged": 0.19548872180451127,
+      "severe_clean": 0.11577241627655743
     }
   ],
   "dates": 291,
   "portfolios": {
     "baseline": {
       "dates": 291,
-      "mean": -0.00811126369948081,
-      "low": -0.0305025677120394,
-      "high": 0.014642865507521967,
-      "positive_share": 0.41237113402061853,
-      "effective_t": -0.4066398560287104
+      "mean": -0.006595618870125345,
+      "low": -0.029358398620833084,
+      "high": 0.01601622274140874,
+      "positive_share": 0.436426116838488,
+      "effective_t": -0.3278324643767451
     },
-    "baseline_severe": 0.0879725085910653,
+    "baseline_severe": 0.09140893470790377,
     "jev_veto": {
       "dates": 0,
       "mean": null,
@@ -47,13 +47,13 @@
     "jev_veto_severe": null,
     "keyword_veto": {
       "dates": 291,
-      "mean": -0.006795514555780989,
-      "low": -0.029281595967522417,
-      "high": 0.01610749530761393,
-      "positive_share": 0.40893470790378006,
-      "effective_t": -0.3380835576746176
+      "mean": -0.005228709064857347,
+      "low": -0.027906437188589657,
+      "high": 0.017612735322430607,
+      "positive_share": 0.4329896907216495,
+      "effective_t": -0.2574157450370206
     },
-    "keyword_veto_severe": 0.08247422680412371,
+    "keyword_veto_severe": 0.08659793814432991,
     "jev_veto_minus_baseline": {
       "dates": 0,
       "mean": null,
@@ -64,11 +64,11 @@
     },
     "keyword_veto_minus_baseline": {
       "dates": 291,
-      "mean": 0.0013157491436998226,
-      "low": 0.0001645368975552626,
-      "high": 0.002722442667932455,
-      "positive_share": 0.061855670103092786,
-      "effective_t": 0.5840420151339059
+      "mean": 0.0013669098052679993,
+      "low": 0.0001434500134993424,
+      "high": 0.0028878137365796076,
+      "positive_share": 0.06872852233676977,
+      "effective_t": 0.6207756777380352
     },
     "jev_veto_minus_keyword_veto": {
       "dates": 0,
@@ -81,9 +81,9 @@
   },
   "verdict": "KEYWORDS_ENOUGH",
   "reasons": [
-    "키워드 제외만으로 H1 대비 +0.13% (하한 +0.02%)"
+    "키워드 제외만으로 H1 대비 +0.14% (하한 +0.01%)"
   ],
-  "generated_at": "2026-11-22T17:52:46+09:00",
+  "generated_at": "2026-11-29T18:33:06+09:00",
   "pit_version": "receipt-pit-v3",
   "availability_policy": "after_receipt_and_answer_capture"
 }
