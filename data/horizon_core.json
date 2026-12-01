@@ -1,58 +1,51 @@
 {
-  "as_of": "2026-11-27",
-  "long_core": [
-    {
-      "name": "HMM",
-      "score": 73.9,
-      "since": "2026-11-25",
-      "symbol": "011200"
-    }
-  ],
+  "as_of": "2026-11-30",
+  "long_core": [],
   "mid_core": [
     {
-      "name": "HMM",
-      "score": 84.3,
-      "since": "2026-11-25",
-      "symbol": "011200"
-    },
-    {
-      "name": "경동나비엔",
-      "score": 81.3,
-      "since": "2026-11-25",
-      "symbol": "009450"
+      "name": "iM금융지주",
+      "score": 83.2,
+      "since": "2026-11-30",
+      "symbol": "139130"
     },
     {
       "name": "CJ CGV",
-      "score": 83.7,
+      "score": 82.6,
       "since": "2026-11-26",
       "symbol": "079160"
+    },
+    {
+      "name": "CJ제일제당",
+      "score": 79.9,
+      "since": "2026-11-30",
+      "symbol": "097950"
     }
   ],
   "tactical": [
     {
       "name": "iM금융지주",
-      "status": "오늘 신규매수 검토",
-      "symbol": "139130"
-    },
-    {
-      "name": "빙그레",
-      "status": "오늘 신규매수 검토",
-      "symbol": "005180"
-    },
-    {
-      "name": "CJ대한통운",
       "status": "강한 후보·가격 대기",
-      "symbol": "000120"
-    },
-    {
-      "name": "포스코인터내셔널",
-      "status": "관찰",
-      "symbol": "047050"
+      "symbol": "139130"
     },
     {
       "name": "CJ제일제당",
       "status": "강한 후보·가격 대기",
       "symbol": "097950"
+    },
+    {
+      "name": "CJ ENM",
+      "status": "관찰",
+      "symbol": "035760"
+    },
+    {
+      "name": "HMM",
+      "status": "관찰",
+      "symbol": "011200"
+    },
+    {
+      "name": "빙그레",
+      "status": "강한 후보·가격 대기",
+      "symbol": "005180"
     }
   ]
 }
