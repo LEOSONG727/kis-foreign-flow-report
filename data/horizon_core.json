@@ -1,51 +1,58 @@
 {
-  "as_of": "2026-11-30",
-  "long_core": [],
+  "as_of": "2026-12-02",
+  "long_core": [
+    {
+      "name": "대한항공",
+      "score": 82.0,
+      "since": "2026-12-02",
+      "symbol": "003490"
+    }
+  ],
   "mid_core": [
     {
-      "name": "iM금융지주",
-      "score": 83.2,
-      "since": "2026-11-30",
-      "symbol": "139130"
-    },
-    {
       "name": "CJ CGV",
-      "score": 82.6,
+      "score": 86.1,
       "since": "2026-11-26",
       "symbol": "079160"
     },
     {
       "name": "CJ제일제당",
-      "score": 79.9,
+      "score": 81.2,
       "since": "2026-11-30",
       "symbol": "097950"
+    },
+    {
+      "name": "CJ대한통운",
+      "score": 80.3,
+      "since": "2026-12-02",
+      "symbol": "000120"
     }
   ],
   "tactical": [
     {
-      "name": "iM금융지주",
-      "status": "강한 후보·가격 대기",
-      "symbol": "139130"
-    },
-    {
-      "name": "CJ제일제당",
-      "status": "강한 후보·가격 대기",
-      "symbol": "097950"
-    },
-    {
-      "name": "CJ ENM",
-      "status": "관찰",
-      "symbol": "035760"
-    },
-    {
-      "name": "HMM",
-      "status": "관찰",
-      "symbol": "011200"
-    },
-    {
       "name": "빙그레",
-      "status": "강한 후보·가격 대기",
+      "status": "오늘 신규매수 검토",
       "symbol": "005180"
+    },
+    {
+      "name": "DB손해보험",
+      "status": "오늘 신규매수 검토",
+      "symbol": "005830"
+    },
+    {
+      "name": "케이뱅크",
+      "status": "오늘 신규매수 검토",
+      "symbol": "279570"
+    },
+    {
+      "name": "대한항공",
+      "status": "강한 후보·가격 대기",
+      "symbol": "003490"
+    },
+    {
+      "name": "CJ대한통운",
+      "status": "강한 후보·가격 대기",
+      "symbol": "000120"
     }
   ]
 }
