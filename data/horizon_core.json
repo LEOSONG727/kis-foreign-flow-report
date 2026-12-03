@@ -1,58 +1,64 @@
 {
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "long_core": [
     {
       "name": "대한항공",
-      "score": 82.0,
+      "score": 81.4,
       "since": "2026-12-02",
       "symbol": "003490"
+    },
+    {
+      "name": "HMM",
+      "score": 78.3,
+      "since": "2026-12-03",
+      "symbol": "011200"
     }
   ],
   "mid_core": [
     {
-      "name": "CJ CGV",
-      "score": 86.1,
-      "since": "2026-11-26",
-      "symbol": "079160"
-    },
-    {
       "name": "CJ제일제당",
-      "score": 81.2,
+      "score": 94.4,
       "since": "2026-11-30",
       "symbol": "097950"
     },
     {
-      "name": "CJ대한통운",
-      "score": 80.3,
-      "since": "2026-12-02",
-      "symbol": "000120"
+      "name": "HMM",
+      "score": 87.6,
+      "since": "2026-12-03",
+      "symbol": "011200"
+    },
+    {
+      "name": "CJ CGV",
+      "score": 81.5,
+      "since": "2026-11-26",
+      "symbol": "079160"
     }
   ],
   "tactical": [
-    {
-      "name": "빙그레",
-      "status": "오늘 신규매수 검토",
-      "symbol": "005180"
-    },
     {
       "name": "DB손해보험",
       "status": "오늘 신규매수 검토",
       "symbol": "005830"
     },
     {
-      "name": "케이뱅크",
+      "name": "빙그레",
       "status": "오늘 신규매수 검토",
-      "symbol": "279570"
+      "symbol": "005180"
     },
     {
-      "name": "대한항공",
+      "name": "제주항공",
       "status": "강한 후보·가격 대기",
-      "symbol": "003490"
+      "symbol": "089590"
     },
     {
-      "name": "CJ대한통운",
+      "name": "CJ제일제당",
       "status": "강한 후보·가격 대기",
-      "symbol": "000120"
+      "symbol": "097950"
+    },
+    {
+      "name": "HMM",
+      "status": "강한 후보·가격 대기",
+      "symbol": "011200"
     }
   ]
 }
